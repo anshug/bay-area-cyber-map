@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//anshug//bay-area-cyber-map//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Bay Area Security Conferences 2027
+BEGIN:VEVENT
+UID:silicon-valley-cybersecurity-summit-winter-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Silicon Valley Cybersecurity Summit (winter)
+LOCATION:Santa Clara Marriott\, Santa Clara
+URL:https://cybersecuritysummit.com/summit/silicon-valley-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:isaca-sv-half-day-conference-ai-governance-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:ISACA SV Half-Day Conference: AI Governance
+LOCATION:Adobe\, Bay Area
+URL:https://events.isacasiliconvalley.org/events/events-list
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bsidessf-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSidesSF
+LOCATION:San Francisco
+URL:https://bsidessf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hackthebay-4-0-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:HackTheBay 4.0
+LOCATION:Public Works\, 161 Erie St\, San Francisco
+URL:https://www.hackthebay.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rsac-conference-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC Conference
+LOCATION:Moscone Center\, San Francisco
+URL:https://www.rsaconference.com/usa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:confidential-computing-summit-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+SUMMARY:Confidential Computing Summit
+LOCATION:San Francisco
+URL:https://events.linuxfoundation.org/confidential-computing-summit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:internet-identity-workshop-iiw-44-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:Internet Identity Workshop (IIW 44)
+LOCATION:Mountain View
+URL:https://internetidentityworkshop.com/upcoming-events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:un-prompted-iii-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:[un]prompted III (tentative)
+LOCATION:San Francisco
+URL:https://unpromptedcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hardwear-io-usa-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:Hardwear.io USA
+LOCATION:Santa Clara Marriott\, Santa Clara
+URL:https://hardwear.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:usenix-sais-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:USENIX SAIS
+LOCATION:Hyatt Regency Santa Clara\, Santa Clara
+URL:https://www.usenix.org/conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:usenix-pepr-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:USENIX PEPR
+LOCATION:Hyatt Regency Santa Clara\, Santa Clara
+URL:https://www.usenix.org/conferences
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyber-security-and-cloud-congress-north-america-2027@bay-area-cyber-ma
+ p
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Cyber Security and Cloud Congress North America
+LOCATION:San Jose McEnery Convention Center\, San Jose
+URL:https://www.cybersecuritycloudexpo.com/northamerica/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silicon-valley-cybersecurity-summit-summer-2027@bay-area-cyber-map
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Silicon Valley Cybersecurity Summit (summer)
+LOCATION:Santa Clara Marriott\, Santa Clara
+URL:https://cybersecuritysummit.com/summits/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

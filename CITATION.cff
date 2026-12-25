@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this list, please cite it as below."
+title: "Bay Area Cyber Map"
+type: dataset
+authors:
+  - given-names: Anshu
+    family-names: Gupta
+    affiliation: Fixin Security
+    website: "https://www.linkedin.com/in/fromanshu/"
+url: "https://anshug.github.io/bay-area-cyber-map/"
+repository-code: "https://github.com/anshug/bay-area-cyber-map"
+license: CC-BY-4.0
+keywords:
+  - cybersecurity communities
+  - San Francisco Bay Area
+  - Silicon Valley
+  - security meetups
+  - infosec conferences
