@@ -40,6 +40,14 @@ ml = lambda t, u: f"[{t}]({u})" if u else t
 mark = lambda o: "†" if o["linkedin_found_by"] == "search match" else ""
 def person_md(o): return f'{ml(o["name"], o["linkedin"])}{mark(o)}, {o["title"]}'
 def person_ht(o): return (f'<a href="{E(o["linkedin"])}">{E(o["name"])}</a>{mark(o)}' if o["linkedin"] else E(o["name"])) + f', {E(o["title"])}'
+def links_md(c):
+    """Website, LinkedIn and events links in one cell, each on its own line."""
+    ls = [("Website", c["website"]), ("LinkedIn", c["linkedin"]), (c["events_label"], c["events_url"])]
+    return "<br>".join(ml(t.replace(" ", "&nbsp;"), u) for t, u in ls if u) or "-"
+def about_md(c):
+    """Description, schedule and who can join, folded away so the table stays compact."""
+    return (f'<details><summary>About</summary>{E(c["description"])}<br><b>Meets:</b> {E(c["meets"])}'
+            f'<br><b>Who:</b> {E(c["who_can_join"])}</details>')
 def people_md(c):
     t = team[c["id"]]
     if not t: return "None published"
@@ -50,10 +58,9 @@ md = ""
 for s in STATUS:
     rs = [c for c in comms if c["status"] == s]
     if not rs: continue
-    md += f"### {s} ({len(rs)})\n\n| Community | Description | Website | LinkedIn | Meetup, Luma or events | Officers | Last and next activity | Notes |\n|---|---|---|---|---|---|---|---|\n"
+    md += f"### {s} ({len(rs)})\n\n| Community | Links | Officers | Last and next activity | Notes |\n|---|---|---|---|---|\n"
     for c in rs:
-        md += "| " + " | ".join([f'**{c["name"]}**<br>{c["region"]}', f'{c["description"]}<br>**Meets:** {c["meets"]}<br>**Who:** {c["who_can_join"]}',
-            ml("Website", c["website"]), ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-", ml(c["events_label"], c["events_url"]) if c["events_url"] else "-",
+        md += "| " + " | ".join([f'**{c["name"]}**<br>{c["region"]}{about_md(c)}', links_md(c),
             people_md(c), "<br>".join(activity(c, ml)), c["notes"]]) + " |\n"
     md += "\n"
 cmd = "| Conference | Dates | City | CFP | About |\n|---|---|---|---|---|\n"

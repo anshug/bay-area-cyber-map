@@ -29,7 +29,7 @@ Each last activity links to its source. Status describes public evidence, not th
 
 ## Communities
 
-Officers are as listed by each community. **†** means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.
+Select **About** under a name for what the community does, when it meets and who can join. Officers are as listed by each community. **†** means the community's site gives no LinkedIn link, so the profile was matched by name and role from a web search. A name with no link means no confident match was found.
 
 {{MD_COMMUNITIES}}
 
