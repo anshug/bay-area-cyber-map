@@ -1,18 +1,16 @@
-![Bay Area Cyber Map: security communities and conferences in the San Francisco Bay Area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+![Bay Area Cyber Map: security communities, conferences and companies in the San Francisco Bay Area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # Bay Area Cyber Map
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/anshug/bay-area-cyber-map)](https://github.com/anshug/bay-area-cyber-map/stargazers)
 
-**{{COUNT}} cybersecurity and privacy communities in the San Francisco Bay Area, with their officers, links and last known activity, plus {{CONFS}} local conferences.** For anyone looking for a local chapter, a meetup, a speaking slot or a volunteer role.
+**{{COUNT}} cybersecurity and privacy communities in the San Francisco Bay Area, with their officers, links and last known activity, plus {{CONFS}} local conferences, {{COMPANIES}} product companies and {{SERVICES}} service providers.** For anyone looking for a local chapter, a meetup, a speaking slot, a vendor or an employer.
 
-**[Website](https://anshug.github.io/bay-area-cyber-map/)** | [Communities, with search and filters](https://anshug.github.io/bay-area-cyber-map/communities/) | [Conferences](https://anshug.github.io/bay-area-cyber-map/conferences/) | [Calendar file (.ics)](https://anshug.github.io/bay-area-cyber-map/conferences-2027.ics) | [Add or correct an entry](#add-or-correct-an-entry)
+**[Website](https://anshug.github.io/bay-area-cyber-map/)** | [Communities, with search and filters](https://anshug.github.io/bay-area-cyber-map/communities/) | [Conferences](https://anshug.github.io/bay-area-cyber-map/conferences/) | [Companies](https://anshug.github.io/bay-area-cyber-map/companies/) | [Service providers](https://anshug.github.io/bay-area-cyber-map/service-providers/) | [Calendar file (.ics)](https://anshug.github.io/bay-area-cyber-map/conferences-2027.ics) | [Add or correct an entry](#add-or-correct-an-entry)
 
 If the list helps you, please star the repo. It helps other security people find it.
 
 Curated by [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), founder of [Tejas Cyber Network](https://www.tejascybernetwork.com), which is one of the communities listed.
-
-A directory of cybersecurity companies with headquarters in the Bay Area is in progress.
 
 Checked {{CHECKED}}.
 
@@ -41,16 +39,29 @@ OWASP Global AppSec USA was in San Francisco in November 2026 and moves to Atlan
 
 For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github.com/anshug/global-cybersecurity-conferences).
 
+## Companies with headquarters in the Bay Area
+
+[Search and filter them on the website](https://anshug.github.io/bay-area-cyber-map/companies/). The city links to its source: the company's own site or its SEC filings. Companies known to have been acquired are left out. The list is not complete, so please [suggest one that is missing](https://github.com/anshug/bay-area-cyber-map/issues).
+
+{{MD_COMPANIES}}
+
+## Service providers with headquarters in the Bay Area
+
+Fixin Security is run by Anshu Gupta, who curates this list.
+
+{{MD_SERVICES}}
+
 ## Use the data
 
 - [communities.csv](communities.csv): one row per community
 - [officers.csv](officers.csv): one row per officer, with the page the name came from
 - [conferences.csv](conferences.csv): one row per conference
+- [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
 - [conferences-2027.ics](https://anshug.github.io/bay-area-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
 
 ## Add or correct an entry
 
-[Open an issue](https://github.com/anshug/bay-area-cyber-map/issues) with the community name, the change and a public link that supports it. For a pull request, edit the CSV files and run `python3 build.py`, which rebuilds this README, the web pages and the calendar file.
+[Open an issue](https://github.com/anshug/bay-area-cyber-map/issues) with the community or company name, the change and a public link that supports it. For a pull request, edit the CSV files and run `python3 build.py`, which rebuilds this README, the web pages and the calendar file.
 
 Listed as an officer and want your entry changed or removed? Open an issue and it will be updated.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild README.md, the web pages and conferences-2027.ics from the three CSV files.
+"""Rebuild README.md, the web pages and conferences-2027.ics from the CSV files.
 
 Usage: python3 build.py "25 December 2026"   (the date shown as "Checked")
 """
@@ -35,6 +35,10 @@ def activity(c, link):
     if c["next_event"]: out.append("Next: " + link(c["next_event"], c["next_event_url"]))
     return out
 
+companies, services = read("companies.csv"), read("service-providers.csv")
+for f in (companies, services):
+    assert len({c["name"].lower() for c in f}) == len(f) and all(c["city"] and c["category"] and c["website"] and c["hq_source"] for c in f)
+
 # README
 ml = lambda t, u: f"[{t}]({u})" if u else t
 mark = lambda o: "†" if o["linkedin_found_by"] == "search match" else ""
@@ -67,6 +71,14 @@ cmd = "| Conference | Dates | City | CFP | About |\n|---|---|---|---|---|\n"
 for r in confs:
     cmd += f'| [**{r["name"]}**]({r["url"]}) | {when(r)} | {r["city"]} | {ml(r["cfp"], r["cfp_url"]) or "-"} | {r["about"]} |\n'
 
+def co_md(f):
+    out = ""
+    for k in sorted({c["category"] for c in f}):
+        rs = [c for c in f if c["category"] == k]
+        out += f"**{k} ({len(rs)})**\n\n| Company | City | LinkedIn | Notes |\n|---|---|---|---|\n"
+        out += "".join(f'| [{c["name"]}]({c["website"]}) | [{c["city"]}]({c["hq_source"]}) | {ml("LinkedIn", c["linkedin"]) if c["linkedin"] else "-"} | {c["notes"] or "-"} |\n' for c in rs) + "\n"
+    return out.rstrip()
+
 # Web page
 hl = lambda t, u: f'<a href="{E(u)}">{E(t)}</a>' if u else E(t)
 def people_page(c):
@@ -89,14 +101,29 @@ for c in comms:
         + cell("Website", hl("Website", c["website"]), "ln") + cell("LinkedIn", hl("LinkedIn", c["linkedin"]) if c["linkedin"] else none, "ln")
         + cell("Events", hl(c["events_label"], c["events_url"]) if c["events_url"] else none, "ln")
         + cell("Officers", people_page(c)) + cell("Notes", E(c["notes"])) + "</tr>\n")
+def co_rows(f):
+    out = ""
+    for c in f:
+        q = " ".join(c[k] for k in ("name", "city", "category", "notes")).lower()
+        cell = lambda label, body, k="": f'<td data-l="{label}"{f" class={k}" if k else ""}>{body}</td>'
+        out += (f'<tr data-s="{E(c["city"])}" data-t="{E(c["category"])}" data-q="{E(q)}"><th scope="row"><span class="nm">{E(c["name"])}</span>'
+            + (f'<span class="rg">{E(c["notes"])}</span>' if c["notes"] else "") + "</th>" + cell("City", E(c["city"])) + cell("Category", E(c["category"]))
+            + cell("Website", hl("Website", c["website"]), "ln") + cell("LinkedIn", hl("LinkedIn", c["linkedin"]) if c["linkedin"] else '<span class="none">None found</span>', "ln")
+            + cell("Source", hl(c["hq_basis"], c["hq_source"])) + "</tr>\n")
+    return out.rstrip()
+co_opts = lambda f, k: "".join(f"<option>{E(x)}</option>" for x in sorted({c[k] for c in f}))
 crow = "".join(f'<li><span class="d">{when(r)}</span><div><a class="tn" href="{E(r["url"])}">{E(r["name"])}</a><p>{E(", ".join(x for x in (r["city"], r["venue"]) if x))}</p><p>{E(r["about"])}</p>'
     + (f'<p class="cfp">CFP: {hl(r["cfp"], r["cfp_url"])}</p>' if r["cfp"] else "") + "</div></li>\n" for r in confs)
 opts = "".join(f'<option>{E(t)}</option>' for t in sorted({c["type"] for c in comms}))
 n = {s: sum(c["status"] == s for c in comms) for s in STATUS}
 sub = {"MD_COMMUNITIES": md.rstrip(), "MD_CONFERENCES": cmd.rstrip(), "ROWS": rows.rstrip(), "CONFERENCES": crow.rstrip(), "TYPES": opts, "CHECKED": CHECKED,
-       "COUNT": len(comms), "ACTIVE": n["Active"], "QUIET": n["Quiet"], "UNCONFIRMED": n["Unconfirmed"], "DORMANT": n["Dormant"], "CONFS": len(confs)}
+       "COUNT": len(comms), "ACTIVE": n["Active"], "QUIET": n["Quiet"], "UNCONFIRMED": n["Unconfirmed"], "DORMANT": n["Dormant"], "CONFS": len(confs),
+       "COMPANIES": len(companies), "SERVICES": len(services), "MD_COMPANIES": co_md(companies), "MD_SERVICES": co_md(services),
+       "CO_ROWS": co_rows(companies), "CO_TYPES": co_opts(companies, "category"), "CO_CITIES": co_opts(companies, "city"),
+       "SV_ROWS": co_rows(services), "SV_TYPES": co_opts(services, "category"), "SV_CITIES": co_opts(services, "city")}
 for src, out in (("templates/README.md", "README.md"), ("templates/home.html", "index.html"),
-                 ("templates/communities.html", "communities/index.html"), ("templates/conferences.html", "conferences/index.html")):
+                 ("templates/communities.html", "communities/index.html"), ("templates/conferences.html", "conferences/index.html"),
+                 ("templates/companies.html", "companies/index.html"), ("templates/service-providers.html", "service-providers/index.html")):
     s = open(src, encoding="utf-8").read()
     for k, v in sub.items(): s = s.replace("{{" + k + "}}", str(v))
     assert "{{" not in s, "unfilled placeholder in " + src
@@ -118,4 +145,4 @@ for r in confs:
             "SUMMARY:" + esc(r["name"] + (f' ({r["when"]})' if r["when"] else "")), "LOCATION:" + esc(", ".join(x for x in (r["venue"], r["city"]) if x)), "URL:" + r["url"], "TRANSP:TRANSPARENT", "END:VEVENT"]
 ics.append("END:VCALENDAR")
 open("conferences-2027.ics", "w", encoding="utf-8", newline="").write("\r\n".join(map(fold, ics)) + "\r\n")
-print(len(comms), "communities,", len(officers), "officer entries,", len(confs), "conferences;", n)
+print(len(comms), "communities,", len(officers), "officer entries,", len(confs), "conferences,", len(companies), "companies,", len(services), "service providers;", n)

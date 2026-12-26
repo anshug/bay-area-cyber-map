@@ -155,3 +155,9 @@ nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-dec
 .pages .go{color:var(--red);font-weight:500}
 .pages .soon{background:#fbf3f2;border-color:#fbf3f2}
 @media(max-width:900px){.pages{grid-template-columns:1fr}.sec .top{padding:28px 0 44px}.sec .who img{width:84px;height:84px;margin:0}}
+
+.pages{grid-template-columns:repeat(2,1fr)}
+table.co{table-layout:auto}table.co td,table.co th{white-space:normal}
+@media(max-width:900px){.pages{grid-template-columns:1fr}}
+.tools select{max-width:100%}
+@media(max-width:600px){.sec h1{font-size:34px}}
