@@ -1,4 +1,4 @@
-![Bay Area Cyber Map: security communities, conferences and companies in the San Francisco Bay Area. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
+![Bay Area Cyber Map: security communities, conferences and companies in the San Francisco Bay Area, with an illustration of the Golden Gate Bridge. By Anshu Gupta, with the Tejas, G-CISO and Fixin Security logos.](assets/banner.jpg)
 
 # Bay Area Cyber Map
 
@@ -326,6 +326,10 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 | [Cywarden](https://www.cywarden.com) | [Dublin](https://www.cywarden.com/contact) | [LinkedIn](https://www.linkedin.com/company/cywarden/) |
 | [Fixin Security](https://www.fixinsecurity.com) | [San Francisco Bay Area](https://www.fixinsecurity.com) | [LinkedIn](https://www.linkedin.com/company/fixin-security/) |
 | [WaveStrong](https://wavestrong.com) | [San Ramon](https://wavestrong.com/contact) | [LinkedIn](https://www.linkedin.com/company/wavestrong/) |
+
+## Other city maps
+
+[NYC Cyber Map](https://github.com/anshug/nyc-cyber-map) | [Washington DC Cyber Map](https://github.com/anshug/washington-dc-cyber-map) | [Boston Cyber Map](https://github.com/anshug/boston-cyber-map)
 
 ## Use the data
 
