@@ -111,179 +111,179 @@ For events elsewhere, see [Global Cybersecurity Conferences 2027](https://github
 
 **AI security (10)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Akto](https://www.akto.io) | [San Francisco](https://www.akto.io/contact) | [LinkedIn](https://www.linkedin.com/company/akto-io/) | - |
-| [Aurascape](https://aurascape.ai) | [Santa Clara](https://aurascape.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/aurascape/) | - |
-| [Credo AI](https://www.credo.ai) | [Los Altos](https://www.credo.ai/privacy) | [LinkedIn](https://www.linkedin.com/company/credo-ai/) | - |
-| [Harmonic Security](https://www.harmonic.security) | [San Francisco](https://www.harmonic.security/contact-us) | [LinkedIn](https://www.linkedin.com/company/harmonic-security/) | - |
-| [Operant AI](https://www.operant.ai) | [San Francisco](https://www.operant.ai/company/privacy) | [LinkedIn](https://www.linkedin.com/company/operantai/) | - |
-| [Opsin](https://www.opsinsecurity.com) | [San Jose](https://www.opsinsecurity.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/opsin-inc/) | - |
-| [PointGuard AI](https://www.pointguardai.com) | [San Jose](https://www.pointguardai.com/about-us) | [LinkedIn](https://www.linkedin.com/company/pointguardai/) | - |
-| [Straiker](https://www.straiker.ai) | [Mountain View](https://www.straiker.ai/contact) | [LinkedIn](https://www.linkedin.com/company/straikerai/) | - |
-| [Vijil](https://www.vijil.ai) | [Menlo Park](https://www.vijil.ai/policies/privacy-policy/) | [LinkedIn](https://www.linkedin.com/company/vijil/) | - |
-| [WitnessAI](https://witness.ai) | [Mountain View](https://witness.ai/contact) | [LinkedIn](https://www.linkedin.com/company/witnessai/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Akto](https://www.akto.io) | [San Francisco](https://www.akto.io/contact) | [LinkedIn](https://www.linkedin.com/company/akto-io/) |
+| [Aurascape](https://aurascape.ai) | [Santa Clara](https://aurascape.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/aurascape/) |
+| [Credo AI](https://www.credo.ai) | [Los Altos](https://www.credo.ai/privacy) | [LinkedIn](https://www.linkedin.com/company/credo-ai/) |
+| [Harmonic Security](https://www.harmonic.security) | [San Francisco](https://www.harmonic.security/contact-us) | [LinkedIn](https://www.linkedin.com/company/harmonic-security/) |
+| [Operant AI](https://www.operant.ai) | [San Francisco](https://www.operant.ai/company/privacy) | [LinkedIn](https://www.linkedin.com/company/operantai/) |
+| [Opsin](https://www.opsinsecurity.com) | [San Jose](https://www.opsinsecurity.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/opsin-inc/) |
+| [PointGuard AI](https://www.pointguardai.com) | [San Jose](https://www.pointguardai.com/about-us) | [LinkedIn](https://www.linkedin.com/company/pointguardai/) |
+| [Straiker](https://www.straiker.ai) | [Mountain View](https://www.straiker.ai/contact) | [LinkedIn](https://www.linkedin.com/company/straikerai/) |
+| [Vijil](https://www.vijil.ai) | [Menlo Park](https://www.vijil.ai/policies/privacy-policy/) | [LinkedIn](https://www.linkedin.com/company/vijil/) |
+| [WitnessAI](https://witness.ai) | [Mountain View](https://witness.ai/contact) | [LinkedIn](https://www.linkedin.com/company/witnessai/) |
 
 **Application security (7)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Cequence Security](https://www.cequence.ai) | [Santa Clara](https://www.cequence.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/cequence-security/) | - |
-| [depthfirst](https://depthfirst.com) | [San Francisco](https://depthfirst.com/legal/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/depthfirst/) | - |
-| [Endor Labs](https://www.endorlabs.com) | [Palo Alto](https://www.endorlabs.com/careers) | [LinkedIn](https://www.linkedin.com/company/endorlabs/) | - |
-| [Lineaje](https://www.lineaje.com) | [Santa Clara](https://www.lineaje.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/lineaje/) | - |
-| [RapidFort](https://www.rapidfort.com) | [Sunnyvale](https://www.rapidfort.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/rapidfort/) | - |
-| [Semgrep](https://semgrep.dev) | [San Francisco](https://semgrep.dev/legal/privacy) | [LinkedIn](https://www.linkedin.com/company/semgrep/) | - |
-| [Truffle Security](https://trufflesecurity.com) | [San Francisco](https://trufflesecurity.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/trufflesecurity/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Cequence Security](https://www.cequence.ai) | [Santa Clara](https://www.cequence.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/cequence-security/) |
+| [depthfirst](https://depthfirst.com) | [San Francisco](https://depthfirst.com/legal/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/depthfirst/) |
+| [Endor Labs](https://www.endorlabs.com) | [Palo Alto](https://www.endorlabs.com/careers) | [LinkedIn](https://www.linkedin.com/company/endorlabs/) |
+| [Lineaje](https://www.lineaje.com) | [Santa Clara](https://www.lineaje.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/lineaje/) |
+| [RapidFort](https://www.rapidfort.com) | [Sunnyvale](https://www.rapidfort.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/rapidfort/) |
+| [Semgrep](https://semgrep.dev) | [San Francisco](https://semgrep.dev/legal/privacy) | [LinkedIn](https://www.linkedin.com/company/semgrep/) |
+| [Truffle Security](https://trufflesecurity.com) | [San Francisco](https://trufflesecurity.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/trufflesecurity/) |
 
 **Blockchain security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [TRM Labs](https://www.trmlabs.com) | [San Francisco](https://www.trmlabs.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/trmlabs/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [TRM Labs](https://www.trmlabs.com) | [San Francisco](https://www.trmlabs.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/trmlabs/) |
 
 **Cloud and SaaS security (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [AppOmni](https://appomni.com) | [San Mateo](https://appomni.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/appomni/) | - |
-| [Obsidian Security](https://www.obsidiansecurity.com) | [Palo Alto](https://www.obsidiansecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/obsidiansecurity/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [AppOmni](https://appomni.com) | [San Mateo](https://appomni.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/appomni/) |
+| [Obsidian Security](https://www.obsidiansecurity.com) | [Palo Alto](https://www.obsidiansecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/obsidiansecurity/) |
 
 **Consumer security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [McAfee](https://www.mcafee.com) | [San Jose](https://www.mcafee.com/en-us/consumer-corporate/contact-us.html) | [LinkedIn](https://www.linkedin.com/company/mcafee/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [McAfee](https://www.mcafee.com) | [San Jose](https://www.mcafee.com/en-us/consumer-corporate/contact-us.html) | [LinkedIn](https://www.linkedin.com/company/mcafee/) |
 
 **Data security and privacy (12)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Bedrock Data](https://bedrockdata.ai) | [San Mateo](https://bedrockdata.ai/contact) | [LinkedIn](https://www.linkedin.com/company/bedrockdataai/) | - |
-| [Cyberhaven](https://www.cyberhaven.com) | [Mountain View](https://www.cyberhaven.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyberhaven/) | - |
-| [Druva](https://www.druva.com) | [Santa Clara](https://www.druva.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/druva/) | - |
-| [Fortanix](https://www.fortanix.com) | [Santa Clara](https://www.fortanix.com) | [LinkedIn](https://www.linkedin.com/company/fortanix/) | - |
-| [Kitecyber](https://www.kitecyber.com) | [Milpitas](https://www.kitecyber.com) | [LinkedIn](https://www.linkedin.com/company/kitecyber/) | - |
-| [Kiteworks](https://www.kiteworks.com) | [San Mateo](https://www.kiteworks.com/contact) | [LinkedIn](https://www.linkedin.com/company/kiteworkscgcp/) | - |
-| [LightBeam.ai](https://www.lightbeam.ai) | [San Jose](https://www.lightbeam.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/lightbeamai/) | - |
-| [Rubrik](https://www.rubrik.com) | [Palo Alto](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001943896&type=10-K) | [LinkedIn](https://www.linkedin.com/company/rubrik-inc/) | - |
-| [Skyflow](https://www.skyflow.com) | [Palo Alto](https://www.skyflow.com/company) | [LinkedIn](https://www.linkedin.com/company/skyflow/) | - |
-| [TrustArc](https://trustarc.com) | [Walnut Creek](https://trustarc.com) | [LinkedIn](https://www.linkedin.com/company/trustarc/) | - |
-| [TrustLogix](https://www.trustlogix.ai) | [Mountain View](https://www.trustlogix.ai/contact) | [LinkedIn](https://www.linkedin.com/company/trustlogix/) | - |
-| [Very Good Security](https://www.verygoodsecurity.com) | [San Francisco](https://www.verygoodsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/very-good-security/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Bedrock Data](https://bedrockdata.ai) | [San Mateo](https://bedrockdata.ai/contact) | [LinkedIn](https://www.linkedin.com/company/bedrockdataai/) |
+| [Cyberhaven](https://www.cyberhaven.com) | [Mountain View](https://www.cyberhaven.com/contact) | [LinkedIn](https://www.linkedin.com/company/cyberhaven/) |
+| [Druva](https://www.druva.com) | [Santa Clara](https://www.druva.com/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/druva/) |
+| [Fortanix](https://www.fortanix.com) | [Santa Clara](https://www.fortanix.com) | [LinkedIn](https://www.linkedin.com/company/fortanix/) |
+| [Kitecyber](https://www.kitecyber.com) | [Milpitas](https://www.kitecyber.com) | [LinkedIn](https://www.linkedin.com/company/kitecyber/) |
+| [Kiteworks](https://www.kiteworks.com) | [San Mateo](https://www.kiteworks.com/contact) | [LinkedIn](https://www.linkedin.com/company/kiteworkscgcp/) |
+| [LightBeam.ai](https://www.lightbeam.ai) | [San Jose](https://www.lightbeam.ai/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/lightbeamai/) |
+| [Rubrik](https://www.rubrik.com) | [Palo Alto](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001943896&type=10-K) | [LinkedIn](https://www.linkedin.com/company/rubrik-inc/) |
+| [Skyflow](https://www.skyflow.com) | [Palo Alto](https://www.skyflow.com/company) | [LinkedIn](https://www.linkedin.com/company/skyflow/) |
+| [TrustArc](https://trustarc.com) | [Walnut Creek](https://trustarc.com) | [LinkedIn](https://www.linkedin.com/company/trustarc/) |
+| [TrustLogix](https://www.trustlogix.ai) | [Mountain View](https://www.trustlogix.ai/contact) | [LinkedIn](https://www.linkedin.com/company/trustlogix/) |
+| [Very Good Security](https://www.verygoodsecurity.com) | [San Francisco](https://www.verygoodsecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/very-good-security/) |
 
 **Email security (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Barracuda Networks](https://www.barracuda.com) | [Campbell](https://www.barracuda.com/company/contact) | [LinkedIn](https://www.linkedin.com/company/barracuda-networks/) | - |
-| [Material Security](https://material.security) | [Redwood City](https://material.security/privacy) | [LinkedIn](https://www.linkedin.com/company/materialsecurity/) | - |
-| [Proofpoint](https://www.proofpoint.com) | [Sunnyvale](https://www.proofpoint.com/us/contact) | [LinkedIn](https://www.linkedin.com/company/proofpoint/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Barracuda Networks](https://www.barracuda.com) | [Campbell](https://www.barracuda.com/company/contact) | [LinkedIn](https://www.linkedin.com/company/barracuda-networks/) |
+| [Material Security](https://material.security) | [Redwood City](https://material.security/privacy) | [LinkedIn](https://www.linkedin.com/company/materialsecurity/) |
+| [Proofpoint](https://www.proofpoint.com) | [Sunnyvale](https://www.proofpoint.com/us/contact) | [LinkedIn](https://www.linkedin.com/company/proofpoint/) |
 
 **Endpoint security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [SentinelOne](https://www.sentinelone.com) | [Mountain View](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001583708&type=10-K) | [LinkedIn](https://www.linkedin.com/company/sentinelone/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [SentinelOne](https://www.sentinelone.com) | [Mountain View](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001583708&type=10-K) | [LinkedIn](https://www.linkedin.com/company/sentinelone/) |
 
 **Fraud and identity verification (6)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Arkose Labs](https://www.arkoselabs.com) | [San Mateo](https://www.arkoselabs.com/contact) | [LinkedIn](https://www.linkedin.com/company/arkoselabs/) | - |
-| [DataVisor](https://www.datavisor.com) | [Mountain View](https://www.datavisor.com/contact) | [LinkedIn](https://www.linkedin.com/company/datavisor/) | - |
-| [Incode](https://www.incode.com) | [San Francisco](https://www.incode.com/contact) | [LinkedIn](https://www.linkedin.com/company/incodetech/) | - |
-| [Jumio](https://www.jumio.com) | [Sunnyvale](https://www.jumio.com/contact/) | [LinkedIn](https://www.linkedin.com/company/jumio/) | - |
-| [Persona](https://withpersona.com) | [San Francisco](https://withpersona.com/contact) | [LinkedIn](https://www.linkedin.com/company/persona-identities/) | - |
-| [Sift](https://sift.com) | [San Francisco](https://sift.com/legal-and-compliance/website-privacy-notice/) | [LinkedIn](https://www.linkedin.com/company/getsift/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Arkose Labs](https://www.arkoselabs.com) | [San Mateo](https://www.arkoselabs.com/contact) | [LinkedIn](https://www.linkedin.com/company/arkoselabs/) |
+| [DataVisor](https://www.datavisor.com) | [Mountain View](https://www.datavisor.com/contact) | [LinkedIn](https://www.linkedin.com/company/datavisor/) |
+| [Incode](https://www.incode.com) | [San Francisco](https://www.incode.com/contact) | [LinkedIn](https://www.linkedin.com/company/incodetech/) |
+| [Jumio](https://www.jumio.com) | [Sunnyvale](https://www.jumio.com/contact/) | [LinkedIn](https://www.linkedin.com/company/jumio/) |
+| [Persona](https://withpersona.com) | [San Francisco](https://withpersona.com/contact) | [LinkedIn](https://www.linkedin.com/company/persona-identities/) |
+| [Sift](https://sift.com) | [San Francisco](https://sift.com/legal-and-compliance/website-privacy-notice/) | [LinkedIn](https://www.linkedin.com/company/getsift/) |
 
 **Governance, risk and compliance (4)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [SAFE](https://safe.security) | [Palo Alto](https://safe.security/contact) | [LinkedIn](https://www.linkedin.com/company/safe-ccrm/) | - |
-| [Secureframe](https://secureframe.com) | [San Francisco](https://secureframe.com/privacy) | [LinkedIn](https://www.linkedin.com/company/secureframe/) | - |
-| [Vanta](https://www.vanta.com) | [San Francisco](https://www.vanta.com/legal/privacy) | [LinkedIn](https://www.linkedin.com/company/vanta-security/) | - |
-| [Zania](https://zania.ai) | [Palo Alto](https://zania.ai/contact) | [LinkedIn](https://www.linkedin.com/company/zaniaai/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [SAFE](https://safe.security) | [Palo Alto](https://safe.security/contact) | [LinkedIn](https://www.linkedin.com/company/safe-ccrm/) |
+| [Secureframe](https://secureframe.com) | [San Francisco](https://secureframe.com/privacy) | [LinkedIn](https://www.linkedin.com/company/secureframe/) |
+| [Vanta](https://www.vanta.com) | [San Francisco](https://www.vanta.com/legal/privacy) | [LinkedIn](https://www.linkedin.com/company/vanta-security/) |
+| [Zania](https://zania.ai) | [Palo Alto](https://zania.ai/contact) | [LinkedIn](https://www.linkedin.com/company/zaniaai/) |
 
 **Hardware and device security (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Axiado](https://axiado.com) | [San Jose](https://axiado.com/contact) | [LinkedIn](https://www.linkedin.com/company/axiado-corporation/) | - |
-| [Lookout](https://www.lookout.com) | [San Jose](https://www.lookout.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/lookout/) | - |
-| [ORDR](https://ordr.net) | [Santa Clara](https://ordr.net/contact) | [LinkedIn](https://www.linkedin.com/company/ordrinc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Axiado](https://axiado.com) | [San Jose](https://axiado.com/contact) | [LinkedIn](https://www.linkedin.com/company/axiado-corporation/) |
+| [Lookout](https://www.lookout.com) | [San Jose](https://www.lookout.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/lookout/) |
+| [ORDR](https://ordr.net) | [Santa Clara](https://ordr.net/contact) | [LinkedIn](https://www.linkedin.com/company/ordrinc/) |
 
 **Identity and access (9)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Andromeda Security](https://www.andromedasecurity.com) | [Los Altos](https://www.andromedasecurity.com/privacy) | [LinkedIn](https://www.linkedin.com/company/andromeda-security/) | - |
-| [Descope](https://www.descope.com) | [Cupertino](https://www.descope.com/terms) | [LinkedIn](https://www.linkedin.com/company/descope/) | - |
-| [Infisical](https://infisical.com) | [San Francisco](https://infisical.com/about) | [LinkedIn](https://www.linkedin.com/company/infisical/) | - |
-| [Lumos](https://www.lumos.com) | [San Francisco](https://www.lumos.com/privacy) | [LinkedIn](https://www.linkedin.com/company/lumosidentity/) | - |
-| [Okta](https://www.okta.com) | [San Francisco](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660134&type=10-K) | [LinkedIn](https://www.linkedin.com/company/okta-inc-/) | - |
-| [Opal Security](https://www.opal.dev) | [San Francisco](https://www.opal.dev/legal/terms-of-service) | [LinkedIn](https://www.linkedin.com/company/opalsecurity/) | - |
-| [P0 Security](https://p0.dev) | [San Francisco](https://p0.dev/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/p0-security/) | - |
-| [Teleport](https://goteleport.com) | [Oakland](https://goteleport.com/about/events/) | [LinkedIn](https://www.linkedin.com/company/go-teleport/) | - |
-| [WorkOS](https://workos.com) | [San Francisco](https://workos.com/contact) | [LinkedIn](https://www.linkedin.com/company/workos-inc/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Andromeda Security](https://www.andromedasecurity.com) | [Los Altos](https://www.andromedasecurity.com/privacy) | [LinkedIn](https://www.linkedin.com/company/andromeda-security/) |
+| [Descope](https://www.descope.com) | [Cupertino](https://www.descope.com/terms) | [LinkedIn](https://www.linkedin.com/company/descope/) |
+| [Infisical](https://infisical.com) | [San Francisco](https://infisical.com/about) | [LinkedIn](https://www.linkedin.com/company/infisical/) |
+| [Lumos](https://www.lumos.com) | [San Francisco](https://www.lumos.com/privacy) | [LinkedIn](https://www.linkedin.com/company/lumosidentity/) |
+| [Okta](https://www.okta.com) | [San Francisco](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001660134&type=10-K) | [LinkedIn](https://www.linkedin.com/company/okta-inc-/) |
+| [Opal Security](https://www.opal.dev) | [San Francisco](https://www.opal.dev/legal/terms-of-service) | [LinkedIn](https://www.linkedin.com/company/opalsecurity/) |
+| [P0 Security](https://p0.dev) | [San Francisco](https://p0.dev/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/p0-security/) |
+| [Teleport](https://goteleport.com) | [Oakland](https://goteleport.com/about/events/) | [LinkedIn](https://www.linkedin.com/company/go-teleport/) |
+| [WorkOS](https://workos.com) | [San Francisco](https://workos.com/contact) | [LinkedIn](https://www.linkedin.com/company/workos-inc/) |
 
 **Network security (15)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [A10 Networks](https://www.a10networks.com) | [San Jose](https://www.a10networks.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/a10networks/) | - |
-| [Cisco](https://www.cisco.com) | [San Jose](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-K) | [LinkedIn](https://www.linkedin.com/company/cisco/) | - |
-| [Cloudflare](https://www.cloudflare.com) | [San Francisco](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477333&type=10-K) | [LinkedIn](https://www.linkedin.com/company/cloudflare/) | - |
-| [ColorTokens](https://colortokens.com) | [San Jose](https://colortokens.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/colortokens-inc./) | - |
-| [Fortinet](https://www.fortinet.com) | [Sunnyvale](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262039&type=10-K) | [LinkedIn](https://www.linkedin.com/company/fortinet/) | - |
-| [Gigamon](https://www.gigamon.com) | [Santa Clara](https://www.gigamon.com/privacy-policy.html) | [LinkedIn](https://www.linkedin.com/company/gigamon/) | - |
-| [Illumio](https://www.illumio.com) | [Sunnyvale](https://www.illumio.com/support/contact) | [LinkedIn](https://www.linkedin.com/company/illumio/) | - |
-| [Infoblox](https://www.infoblox.com) | [Santa Clara](https://www.infoblox.com/company/contact/) | [LinkedIn](https://www.linkedin.com/company/infoblox/) | - |
-| [Menlo Security](https://www.menlosecurity.com) | [Mountain View](https://www.menlosecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/menlo-security/) | - |
-| [Netskope](https://www.netskope.com) | [Santa Clara](https://www.netskope.com/solutions/legal) | [LinkedIn](https://www.linkedin.com/company/netskope/) | - |
-| [Palo Alto Networks](https://www.paloaltonetworks.com) | [Santa Clara](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=10-K) | [LinkedIn](https://www.linkedin.com/company/palo-alto-networks/) | - |
-| [SonicWall](https://www.sonicwall.com) | [Milpitas](https://www.sonicwall.com/customers/contact-sales) | [LinkedIn](https://www.linkedin.com/company/sonicwall/) | - |
-| [Twingate](https://www.twingate.com) | [Redwood City](https://www.twingate.com/privacy) | [LinkedIn](https://www.linkedin.com/company/twingate/) | - |
-| [Versa Networks](https://versa-networks.com) | [Santa Clara](https://versa-networks.com/contact/) | [LinkedIn](https://www.linkedin.com/company/versa-networks/) | - |
-| [Zscaler](https://www.zscaler.com) | [Santa Clara](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001713683&type=10-K) | [LinkedIn](https://www.linkedin.com/company/zscaler/) | Agreed in November 2026 to be acquired by CrowdStrike |
+| Company | City | LinkedIn |
+|---|---|---|
+| [A10 Networks](https://www.a10networks.com) | [San Jose](https://www.a10networks.com/contact-us/) | [LinkedIn](https://www.linkedin.com/company/a10networks/) |
+| [Cisco](https://www.cisco.com) | [San Jose](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-K) | [LinkedIn](https://www.linkedin.com/company/cisco/) |
+| [Cloudflare](https://www.cloudflare.com) | [San Francisco](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477333&type=10-K) | [LinkedIn](https://www.linkedin.com/company/cloudflare/) |
+| [ColorTokens](https://colortokens.com) | [San Jose](https://colortokens.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/colortokens-inc./) |
+| [Fortinet](https://www.fortinet.com) | [Sunnyvale](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262039&type=10-K) | [LinkedIn](https://www.linkedin.com/company/fortinet/) |
+| [Gigamon](https://www.gigamon.com) | [Santa Clara](https://www.gigamon.com/privacy-policy.html) | [LinkedIn](https://www.linkedin.com/company/gigamon/) |
+| [Illumio](https://www.illumio.com) | [Sunnyvale](https://www.illumio.com/support/contact) | [LinkedIn](https://www.linkedin.com/company/illumio/) |
+| [Infoblox](https://www.infoblox.com) | [Santa Clara](https://www.infoblox.com/company/contact/) | [LinkedIn](https://www.linkedin.com/company/infoblox/) |
+| [Menlo Security](https://www.menlosecurity.com) | [Mountain View](https://www.menlosecurity.com/contact) | [LinkedIn](https://www.linkedin.com/company/menlo-security/) |
+| [Netskope](https://www.netskope.com) | [Santa Clara](https://www.netskope.com/solutions/legal) | [LinkedIn](https://www.linkedin.com/company/netskope/) |
+| [Palo Alto Networks](https://www.paloaltonetworks.com) | [Santa Clara](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=10-K) | [LinkedIn](https://www.linkedin.com/company/palo-alto-networks/) |
+| [SonicWall](https://www.sonicwall.com) | [Milpitas](https://www.sonicwall.com/customers/contact-sales) | [LinkedIn](https://www.linkedin.com/company/sonicwall/) |
+| [Twingate](https://www.twingate.com) | [Redwood City](https://www.twingate.com/privacy) | [LinkedIn](https://www.linkedin.com/company/twingate/) |
+| [Versa Networks](https://versa-networks.com) | [Santa Clara](https://versa-networks.com/contact/) | [LinkedIn](https://www.linkedin.com/company/versa-networks/) |
+| [Zscaler](https://www.zscaler.com) | [Santa Clara](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001713683&type=10-K) | [LinkedIn](https://www.linkedin.com/company/zscaler/) |
 
 **Offensive security (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Bugcrowd](https://www.bugcrowd.com) | [San Francisco](https://www.bugcrowd.com/about/contact/) | [LinkedIn](https://www.linkedin.com/company/bugcrowd/) | - |
-| [HackerOne](https://www.hackerone.com) | [San Francisco](https://www.hackerone.com/privacy) | [LinkedIn](https://www.linkedin.com/company/hackerone/) | - |
-| [Horizon3.ai](https://horizon3.ai) | [San Francisco](https://horizon3.ai/about-us/) | [LinkedIn](https://www.linkedin.com/company/horizon3ai/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Bugcrowd](https://www.bugcrowd.com) | [San Francisco](https://www.bugcrowd.com/about/contact/) | [LinkedIn](https://www.linkedin.com/company/bugcrowd/) |
+| [HackerOne](https://www.hackerone.com) | [San Francisco](https://www.hackerone.com/privacy) | [LinkedIn](https://www.linkedin.com/company/hackerone/) |
+| [Horizon3.ai](https://horizon3.ai) | [San Francisco](https://horizon3.ai/about-us/) | [LinkedIn](https://www.linkedin.com/company/horizon3ai/) |
 
 **Security operations (9)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Anomali](https://www.anomali.com) | [Redwood City](https://www.anomali.com/contact) | [LinkedIn](https://www.linkedin.com/company/anomali/) | - |
-| [Anvilogic](https://www.anvilogic.com) | [Palo Alto](https://www.anvilogic.com/privacy) | [LinkedIn](https://www.linkedin.com/company/anvilogic/) | - |
-| [CYGNVS](https://cygnvs.com) | [San Mateo](https://cygnvs.com/privacy) | [LinkedIn](https://www.linkedin.com/company/cygnvs/) | - |
-| [Cylake](https://cylake.com) | [Sunnyvale](https://cylake.com/contact) | [LinkedIn](https://www.linkedin.com/company/cylake-ai/) | - |
-| [Exaforce](https://www.exaforce.com) | [San Jose](https://www.exaforce.com/policy-archive/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/exaforce/) | - |
-| [Prophet Security](https://www.prophetsecurity.ai) | [Palo Alto](https://www.prophetsecurity.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/prophetsecurity/) | - |
-| [Scanner](https://scanner.dev) | [San Francisco](https://scanner.dev/privacy) | - | - |
-| [Simbian](https://simbian.ai) | [Mountain View](https://simbian.ai/contact) | [LinkedIn](https://www.linkedin.com/company/simbian/) | - |
-| [Stellar Cyber](https://stellarcyber.ai) | [San Jose](https://stellarcyber.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/stellarcyber/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Anomali](https://www.anomali.com) | [Redwood City](https://www.anomali.com/contact) | [LinkedIn](https://www.linkedin.com/company/anomali/) |
+| [Anvilogic](https://www.anvilogic.com) | [Palo Alto](https://www.anvilogic.com/privacy) | [LinkedIn](https://www.linkedin.com/company/anvilogic/) |
+| [CYGNVS](https://cygnvs.com) | [San Mateo](https://cygnvs.com/privacy) | [LinkedIn](https://www.linkedin.com/company/cygnvs/) |
+| [Cylake](https://cylake.com) | [Sunnyvale](https://cylake.com/contact) | [LinkedIn](https://www.linkedin.com/company/cylake-ai/) |
+| [Exaforce](https://www.exaforce.com) | [San Jose](https://www.exaforce.com/policy-archive/privacy-policy) | [LinkedIn](https://www.linkedin.com/company/exaforce/) |
+| [Prophet Security](https://www.prophetsecurity.ai) | [Palo Alto](https://www.prophetsecurity.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/prophetsecurity/) |
+| [Scanner](https://scanner.dev) | [San Francisco](https://scanner.dev/privacy) | - |
+| [Simbian](https://simbian.ai) | [Mountain View](https://simbian.ai/contact) | [LinkedIn](https://www.linkedin.com/company/simbian/) |
+| [Stellar Cyber](https://stellarcyber.ai) | [San Jose](https://stellarcyber.ai/contact-us) | [LinkedIn](https://www.linkedin.com/company/stellarcyber/) |
 
 **Threat detection (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Acalvio](https://www.acalvio.com) | [Santa Clara](https://www.acalvio.com/contact) | [LinkedIn](https://www.linkedin.com/company/acalvio-technologies/) | - |
-| [Corelight](https://corelight.com) | [San Francisco](https://corelight.com/company/newsroom/press-releases/2026-12-08-corelight-announces-zscaler-integration-to-expand-network-visibility-across-sase-platform) | [LinkedIn](https://www.linkedin.com/company/corelight/) | - |
-| [Vectra AI](https://www.vectra.ai) | [San Jose](https://www.vectra.ai/about/contact) | [LinkedIn](https://www.linkedin.com/company/vectra_ai/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Acalvio](https://www.acalvio.com) | [Santa Clara](https://www.acalvio.com/contact) | [LinkedIn](https://www.linkedin.com/company/acalvio-technologies/) |
+| [Corelight](https://corelight.com) | [San Francisco](https://corelight.com/company/newsroom/press-releases/2026-12-08-corelight-announces-zscaler-integration-to-expand-network-visibility-across-sase-platform) | [LinkedIn](https://www.linkedin.com/company/corelight/) |
+| [Vectra AI](https://www.vectra.ai) | [San Jose](https://www.vectra.ai/about/contact) | [LinkedIn](https://www.linkedin.com/company/vectra_ai/) |
 
 **Vulnerability and exposure management (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [ArmorCode](https://www.armorcode.com) | [Palo Alto](https://www.armorcode.com/contact) | [LinkedIn](https://www.linkedin.com/company/armorcode/) | - |
-| [Qualys](https://www.qualys.com) | [Foster City](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001107843&type=10-K) | [LinkedIn](https://www.linkedin.com/company/qualys/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [ArmorCode](https://www.armorcode.com) | [Palo Alto](https://www.armorcode.com/contact) | [LinkedIn](https://www.linkedin.com/company/armorcode/) |
+| [Qualys](https://www.qualys.com) | [Foster City](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001107843&type=10-K) | [LinkedIn](https://www.linkedin.com/company/qualys/) |
 
 ## Service providers with headquarters in the Bay Area
 
@@ -291,41 +291,41 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Audit and compliance (2)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [InfoGuard Cyber Security](https://www.infoguardsecurity.com) | [San Jose](https://www.infoguardsecurity.com/contact/) | [LinkedIn](https://www.linkedin.com/company/infoguard-cyber-security/) | - |
-| [Sensiba](https://sensiba.com) | [San Jose](https://sensiba.com/contact) | [LinkedIn](https://www.linkedin.com/company/sensiba/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [InfoGuard Cyber Security](https://www.infoguardsecurity.com) | [San Jose](https://www.infoguardsecurity.com/contact/) | [LinkedIn](https://www.linkedin.com/company/infoguard-cyber-security/) |
+| [Sensiba](https://sensiba.com) | [San Jose](https://sensiba.com/contact) | [LinkedIn](https://www.linkedin.com/company/sensiba/) |
 
 **Managed IT and security (4)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [BC Networks](https://bcnetworks.com) | [San Jose](https://bcnetworks.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/bc-networks/) | - |
-| [NuSpective](https://nuspective.com) | [Pleasanton](https://nuspective.com/contact) | [LinkedIn](https://www.linkedin.com/company/nuspective/) | - |
-| [Sagacent Technologies](https://sagacent.com) | [San Jose](https://sagacent.com/contact) | [LinkedIn](https://www.linkedin.com/company/sagacent-technologies/) | - |
-| [TruAdvantage](https://www.truadvantage.com) | [San Jose](https://www.truadvantage.com/contact) | [LinkedIn](https://www.linkedin.com/company/truadvantage/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [BC Networks](https://bcnetworks.com) | [San Jose](https://bcnetworks.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/bc-networks/) |
+| [NuSpective](https://nuspective.com) | [Pleasanton](https://nuspective.com/contact) | [LinkedIn](https://www.linkedin.com/company/nuspective/) |
+| [Sagacent Technologies](https://sagacent.com) | [San Jose](https://sagacent.com/contact) | [LinkedIn](https://www.linkedin.com/company/sagacent-technologies/) |
+| [TruAdvantage](https://www.truadvantage.com) | [San Jose](https://www.truadvantage.com/contact) | [LinkedIn](https://www.linkedin.com/company/truadvantage/) |
 
 **Managed security (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Netswitch](https://netswitch.net) | [South San Francisco](https://netswitch.net/contact) | [LinkedIn](https://www.linkedin.com/company/netswitch-technology-management/) | - |
-| [SafeAeon](https://www.safeaeon.com) | [Pleasanton](https://www.safeaeon.com/contact) | [LinkedIn](https://www.linkedin.com/company/safeaeon/) | - |
-| [Sennovate](https://sennovate.com) | [San Ramon](https://sennovate.com/contact) | [LinkedIn](https://www.linkedin.com/company/sennovate/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Netswitch](https://netswitch.net) | [South San Francisco](https://netswitch.net/contact) | [LinkedIn](https://www.linkedin.com/company/netswitch-technology-management/) |
+| [SafeAeon](https://www.safeaeon.com) | [Pleasanton](https://www.safeaeon.com/contact) | [LinkedIn](https://www.linkedin.com/company/safeaeon/) |
+| [Sennovate](https://sennovate.com) | [San Ramon](https://sennovate.com/contact) | [LinkedIn](https://www.linkedin.com/company/sennovate/) |
 
 **Penetration testing and application security (1)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Doyensec](https://doyensec.com) | [San Francisco](https://doyensec.com/contact) | [LinkedIn](https://www.linkedin.com/company/doyensec/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Doyensec](https://doyensec.com) | [San Francisco](https://doyensec.com/contact) | [LinkedIn](https://www.linkedin.com/company/doyensec/) |
 
 **Security consulting (3)**
 
-| Company | City | LinkedIn | Notes |
-|---|---|---|---|
-| [Cywarden](https://www.cywarden.com) | [Dublin](https://www.cywarden.com/contact) | [LinkedIn](https://www.linkedin.com/company/cywarden/) | - |
-| [Fixin Security](https://www.fixinsecurity.com) | [San Francisco Bay Area](https://www.fixinsecurity.com) | [LinkedIn](https://www.linkedin.com/company/fixin-security/) | - |
-| [WaveStrong](https://wavestrong.com) | [San Ramon](https://wavestrong.com/contact) | [LinkedIn](https://www.linkedin.com/company/wavestrong/) | - |
+| Company | City | LinkedIn |
+|---|---|---|
+| [Cywarden](https://www.cywarden.com) | [Dublin](https://www.cywarden.com/contact) | [LinkedIn](https://www.linkedin.com/company/cywarden/) |
+| [Fixin Security](https://www.fixinsecurity.com) | [San Francisco Bay Area](https://www.fixinsecurity.com) | [LinkedIn](https://www.linkedin.com/company/fixin-security/) |
+| [WaveStrong](https://wavestrong.com) | [San Ramon](https://wavestrong.com/contact) | [LinkedIn](https://www.linkedin.com/company/wavestrong/) |
 
 ## Use the data
 
