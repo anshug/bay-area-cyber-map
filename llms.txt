@@ -1,0 +1,186 @@
+# Bay Area Cyber Map
+
+> A free, open directory of the Bay Area cybersecurity ecosystem by Anshu Gupta: 30 security communities with organizers and activity status, 17 security conferences, 91 cybersecurity product companies and 13 service providers. Communities last checked 25 December 2026. Licensed under CC BY 4.0, attribution to Anshu Gupta required.
+
+## Pages
+
+- [Home](https://anshug.github.io/bay-area-cyber-map/): Overview of the map.
+- [Communities](https://anshug.github.io/bay-area-cyber-map/communities/): Security communities, their organizers, links and most recent event found.
+- [Conferences](https://anshug.github.io/bay-area-cyber-map/conferences/): Security conferences in 2027. [Calendar file](https://anshug.github.io/bay-area-cyber-map/conferences-2027.ics)
+- [Companies](https://anshug.github.io/bay-area-cyber-map/companies/): Cybersecurity product companies headquartered in the area.
+- [Service Providers](https://anshug.github.io/bay-area-cyber-map/service-providers/): Security service providers headquartered in the area.
+
+## Data
+
+- [communities.csv](https://anshug.github.io/bay-area-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/bay-area-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/bay-area-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/bay-area-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/bay-area-cyber-map/service-providers.csv)
+- [Source on GitHub](https://github.com/anshug/bay-area-cyber-map)
+
+## Communities
+
+- [Tejas Cyber Network](https://www.tejascybernetwork.com): status Active
+- [ISC2 East Bay Chapter](https://isc2-eastbay-chapter.org/): status Active
+- [ISC2 Silicon Valley Chapter](https://www.isc2-siliconvalley-chapter.org/): status Active
+- [ISC2 San Francisco Chapter](https://www.isc2-sf-chapter.org/): status Active
+- [Cloud Security Alliance, San Francisco Chapter](https://csasfo.com/): status Active
+- [OWASP Bay Area Chapter](https://owasp.org/www-chapter-bay-area/): status Active
+- [ISACA Silicon Valley Chapter](https://isacasiliconvalley.org/): status Active
+- [ISACA San Francisco Chapter](https://engage.isaca.org/sanfranciscochapter/home): status Active
+- [ISSA Silicon Valley Chapter](https://sv-issa.org/): status Active
+- [WiCyS Silicon Valley Affiliate](https://www.wicyssiliconvalley.org/): status Active
+- [WISP (Women in Security and Privacy)](https://www.wisporg.com/): status Active
+- [Secure Diversity and Day of Shecurity](https://securediversity.org/): status Active
+- [Pacific Hackers Association](https://www.pacifichackers.org/): status Active
+- [DC415 (DEF CON Group San Francisco)](https://dc415.net/): status Active
+- [DC510 (DEF CON Group East Bay)](https://dc510.com/): status Active
+- [AI Security Engineers, San Francisco](https://www.meetup.com/aiseceng-san-francisco-bay-area/): status Active
+- [AI Tinkerers in Cybersecurity, San Francisco](https://sf.aitinkerers.org/): status Active
+- [ISSA San Francisco Bay Area Chapter](https://sfbay.issa.org/): status Quiet
+- [IAPP San Francisco Bay Area KnowledgeNet](https://iapp.org/community/iapp-chapters/san-francisco-bay-area-ca): status Quiet
+- [IAPP Silicon Valley KnowledgeNet](https://iapp.org/community/iapp-chapters/silicon-valley-ca): status Quiet
+- [Silicon Valley Cybersecurity Meetup](https://www.meetup.com/silicon-valley-cybersecurity/): status Quiet
+- [BERKE1337 (UC Berkeley)](https://1337.berkeley.edu/): status Quiet
+- [InfraGard San Francisco Bay Area](https://sfbayinfragard.org/): status Unconfirmed
+- [Cyversity Bay Area Chapter](https://www.cyversity.org/bay-area-chapter): status Unconfirmed
+- [DC408 (DEF CON Group San Jose)](https://dc408.com/): status Unconfirmed
+- [2600 Meetings (San Francisco and San Jose)](https://www.2600.com/meetings/): status Unconfirmed
+- [East Bay Cyber](https://eastbaycyber.org/): status Unconfirmed
+- [SJSU Cyber Intelligence and Security Club](https://ischoolgroups.sjsu.edu/cisclub/): status Unconfirmed
+- [CSNP San Francisco](https://www.meetup.com/csnp-san-francisco-cybersecurity/): status Dormant
+- [Women's Society of Cyberjutsu, Bay Area](https://www.meetup.com/women-in-cybersecurity-cyberjutsu-bay-area-san-francisco/): status Dormant
+
+## Conferences
+
+- [Silicon Valley Cybersecurity Summit (winter)](https://cybersecuritysummit.com/summit/silicon-valley-3/): Feb 16, 2027, Santa Clara
+- [ISACA SV Half-Day Conference: AI Governance](https://events.isacasiliconvalley.org/events/events-list): Feb 18, 2027, Bay Area
+- [BSidesSF](https://bsidessf.org/): Apr 3-4, 2027, San Francisco
+- [HackTheBay 4.0](https://www.hackthebay.org/): Apr 5, 2027, San Francisco
+- [RSAC Conference](https://www.rsaconference.com/usa): Apr 5-8, 2027, San Francisco
+- [Confidential Computing Summit](https://events.linuxfoundation.org/confidential-computing-summit/): Apr 19-20, 2027, San Francisco
+- [Internet Identity Workshop (IIW 44)](https://internetidentityworkshop.com/upcoming-events/): Apr 27-29, 2027, Mountain View
+- [[un]prompted III](https://unpromptedcon.org/): May 4-6, 2027 (tentative), San Francisco
+- [Hardwear.io USA](https://hardwear.io/): May 17-21, 2027, Santa Clara
+- [USENIX SAIS](https://www.usenix.org/conferences): Jun 7-8, 2027, Santa Clara
+- [USENIX PEPR](https://www.usenix.org/conferences): Jun 7-8, 2027, Santa Clara
+- [Cyber Security and Cloud Congress North America](https://www.cybersecuritycloudexpo.com/northamerica/): Jun 16-17, 2027, San Jose
+- [Silicon Valley Cybersecurity Summit (summer)](https://cybersecuritysummit.com/summits/): Aug 19, 2027, Santa Clara
+- [ISACA Silicon Valley Annual Conference](https://events.isacasiliconvalley.org/conference): Last held Aug 27-28, 2026, Santa Clara
+- [Pacific Hackers Conference (PHACK 6.0)](https://www.phack.org/): 2027, dates to be announced, Bay Area
+- [Day of Shecurity](https://securediversity.org/dos/): Last held Nov 12-13, 2026; returning in 2027, San Francisco and online
+- [ISC2 East Bay conferences](https://isc2-eastbay-chapter.org/events/): Last held Mar 13 and Nov 13, 2026, East Bay
+
+## Companies
+
+- [A10 Networks](https://www.a10networks.com): Network security, San Jose
+- [Acalvio](https://www.acalvio.com): Threat detection, Santa Clara
+- [Akto](https://www.akto.io): AI security, San Francisco
+- [Andromeda Security](https://www.andromedasecurity.com): Identity and access, Los Altos
+- [Anomali](https://www.anomali.com): Security operations, Redwood City
+- [Anvilogic](https://www.anvilogic.com): Security operations, Palo Alto
+- [AppOmni](https://appomni.com): Cloud and SaaS security, San Mateo
+- [Arkose Labs](https://www.arkoselabs.com): Fraud and identity verification, San Mateo
+- [ArmorCode](https://www.armorcode.com): Vulnerability and exposure management, Palo Alto
+- [Aurascape](https://aurascape.ai): AI security, Santa Clara
+- [Axiado](https://axiado.com): Hardware and device security, San Jose
+- [Barracuda Networks](https://www.barracuda.com): Email security, Campbell
+- [Bedrock Data](https://bedrockdata.ai): Data security and privacy, San Mateo
+- [Bugcrowd](https://www.bugcrowd.com): Offensive security, San Francisco
+- [Cequence Security](https://www.cequence.ai): Application security, Santa Clara
+- [Cisco](https://www.cisco.com): Network security, San Jose
+- [Cloudflare](https://www.cloudflare.com): Network security, San Francisco
+- [ColorTokens](https://colortokens.com): Network security, San Jose
+- [Corelight](https://corelight.com): Threat detection, San Francisco
+- [Credo AI](https://www.credo.ai): AI security, Los Altos
+- [Cyberhaven](https://www.cyberhaven.com): Data security and privacy, Mountain View
+- [CYGNVS](https://cygnvs.com): Security operations, San Mateo
+- [Cylake](https://cylake.com): Security operations, Sunnyvale
+- [DataVisor](https://www.datavisor.com): Fraud and identity verification, Mountain View
+- [depthfirst](https://depthfirst.com): Application security, San Francisco
+- [Descope](https://www.descope.com): Identity and access, Cupertino
+- [Druva](https://www.druva.com): Data security and privacy, Santa Clara
+- [Endor Labs](https://www.endorlabs.com): Application security, Palo Alto
+- [Exaforce](https://www.exaforce.com): Security operations, San Jose
+- [Fortanix](https://www.fortanix.com): Data security and privacy, Santa Clara
+- [Fortinet](https://www.fortinet.com): Network security, Sunnyvale
+- [Gigamon](https://www.gigamon.com): Network security, Santa Clara
+- [HackerOne](https://www.hackerone.com): Offensive security, San Francisco
+- [Harmonic Security](https://www.harmonic.security): AI security, San Francisco
+- [Horizon3.ai](https://horizon3.ai): Offensive security, San Francisco
+- [Illumio](https://www.illumio.com): Network security, Sunnyvale
+- [Incode](https://www.incode.com): Fraud and identity verification, San Francisco
+- [Infisical](https://infisical.com): Identity and access, San Francisco
+- [Infoblox](https://www.infoblox.com): Network security, Santa Clara
+- [Jumio](https://www.jumio.com): Fraud and identity verification, Sunnyvale
+- [Kitecyber](https://www.kitecyber.com): Data security and privacy, Milpitas
+- [Kiteworks](https://www.kiteworks.com): Data security and privacy, San Mateo
+- [LightBeam.ai](https://www.lightbeam.ai): Data security and privacy, San Jose
+- [Lineaje](https://www.lineaje.com): Application security, Santa Clara
+- [Lookout](https://www.lookout.com): Hardware and device security, San Jose
+- [Lumos](https://www.lumos.com): Identity and access, San Francisco
+- [Material Security](https://material.security): Email security, Redwood City
+- [McAfee](https://www.mcafee.com): Consumer security, San Jose
+- [Menlo Security](https://www.menlosecurity.com): Network security, Mountain View
+- [Netskope](https://www.netskope.com): Network security, Santa Clara
+- [Obsidian Security](https://www.obsidiansecurity.com): Cloud and SaaS security, Palo Alto
+- [Okta](https://www.okta.com): Identity and access, San Francisco
+- [Opal Security](https://www.opal.dev): Identity and access, San Francisco
+- [Operant AI](https://www.operant.ai): AI security, San Francisco
+- [Opsin](https://www.opsinsecurity.com): AI security, San Jose
+- [ORDR](https://ordr.net): Hardware and device security, Santa Clara
+- [P0 Security](https://p0.dev): Identity and access, San Francisco
+- [Palo Alto Networks](https://www.paloaltonetworks.com): Network security, Santa Clara
+- [Persona](https://withpersona.com): Fraud and identity verification, San Francisco
+- [PointGuard AI](https://www.pointguardai.com): AI security, San Jose
+- [Proofpoint](https://www.proofpoint.com): Email security, Sunnyvale
+- [Prophet Security](https://www.prophetsecurity.ai): Security operations, Palo Alto
+- [Qualys](https://www.qualys.com): Vulnerability and exposure management, Foster City
+- [RapidFort](https://www.rapidfort.com): Application security, Sunnyvale
+- [Rubrik](https://www.rubrik.com): Data security and privacy, Palo Alto
+- [SAFE](https://safe.security): Governance, risk and compliance, Palo Alto
+- [Scanner](https://scanner.dev): Security operations, San Francisco
+- [Secureframe](https://secureframe.com): Governance, risk and compliance, San Francisco
+- [Semgrep](https://semgrep.dev): Application security, San Francisco
+- [SentinelOne](https://www.sentinelone.com): Endpoint security, Mountain View
+- [Sift](https://sift.com): Fraud and identity verification, San Francisco
+- [Simbian](https://simbian.ai): Security operations, Mountain View
+- [Skyflow](https://www.skyflow.com): Data security and privacy, Palo Alto
+- [SonicWall](https://www.sonicwall.com): Network security, Milpitas
+- [Stellar Cyber](https://stellarcyber.ai): Security operations, San Jose
+- [Straiker](https://www.straiker.ai): AI security, Mountain View
+- [Teleport](https://goteleport.com): Identity and access, Oakland
+- [TRM Labs](https://www.trmlabs.com): Blockchain security, San Francisco
+- [Truffle Security](https://trufflesecurity.com): Application security, San Francisco
+- [TrustArc](https://trustarc.com): Data security and privacy, Walnut Creek
+- [TrustLogix](https://www.trustlogix.ai): Data security and privacy, Mountain View
+- [Twingate](https://www.twingate.com): Network security, Redwood City
+- [Vanta](https://www.vanta.com): Governance, risk and compliance, San Francisco
+- [Vectra AI](https://www.vectra.ai): Threat detection, San Jose
+- [Versa Networks](https://versa-networks.com): Network security, Santa Clara
+- [Very Good Security](https://www.verygoodsecurity.com): Data security and privacy, San Francisco
+- [Vijil](https://www.vijil.ai): AI security, Menlo Park
+- [WitnessAI](https://witness.ai): AI security, Mountain View
+- [WorkOS](https://workos.com): Identity and access, San Francisco
+- [Zania](https://zania.ai): Governance, risk and compliance, Palo Alto
+- [Zscaler](https://www.zscaler.com): Network security, Santa Clara
+
+## Service Providers
+
+- [BC Networks](https://bcnetworks.com): Managed IT and security, San Jose
+- [Cywarden](https://www.cywarden.com): Security consulting, Dublin
+- [Doyensec](https://doyensec.com): Penetration testing and application security, San Francisco
+- [Fixin Security](https://www.fixinsecurity.com): Security consulting, San Francisco Bay Area
+- [InfoGuard Cyber Security](https://www.infoguardsecurity.com): Audit and compliance, San Jose
+- [Netswitch](https://netswitch.net): Managed security, South San Francisco
+- [NuSpective](https://nuspective.com): Managed IT and security, Pleasanton
+- [SafeAeon](https://www.safeaeon.com): Managed security, Pleasanton
+- [Sagacent Technologies](https://sagacent.com): Managed IT and security, San Jose
+- [Sennovate](https://sennovate.com): Managed security, San Ramon
+- [Sensiba](https://sensiba.com): Audit and compliance, San Jose
+- [TruAdvantage](https://www.truadvantage.com): Managed IT and security, San Jose
+- [WaveStrong](https://wavestrong.com): Security consulting, San Ramon
+
+## Related
+
+- [New York City Cyber Map](https://anshug.github.io/nyc-cyber-map/)
+- [Washington DC Cyber Map](https://anshug.github.io/washington-dc-cyber-map/)
+- [Boston Cyber Map](https://anshug.github.io/boston-cyber-map/)
+- [Anshu Gupta](https://www.anshugupta.com/)
