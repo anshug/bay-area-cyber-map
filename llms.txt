@@ -12,7 +12,7 @@
 
 ## Data
 
-- [communities.csv](https://anshug.github.io/bay-area-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/bay-area-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/bay-area-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/bay-area-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/bay-area-cyber-map/service-providers.csv)
+- [communities.csv](https://anshug.github.io/bay-area-cyber-map/communities.csv), [officers.csv](https://anshug.github.io/bay-area-cyber-map/officers.csv), [conferences.csv](https://anshug.github.io/bay-area-cyber-map/conferences.csv), [companies.csv](https://anshug.github.io/bay-area-cyber-map/companies.csv), [service-providers.csv](https://anshug.github.io/bay-area-cyber-map/service-providers.csv), [service-provider-founders.csv](https://anshug.github.io/bay-area-cyber-map/service-provider-founders.csv)
 - [Source on GitHub](https://github.com/anshug/bay-area-cyber-map)
 
 ## Communities
@@ -164,19 +164,19 @@
 
 ## Service Providers
 
-- [BC Networks](https://bcnetworks.com): Managed IT and security, San Jose
-- [Cywarden](https://www.cywarden.com): Security consulting, Dublin
-- [Doyensec](https://doyensec.com): Penetration testing and application security, San Francisco
-- [Fixin Security](https://www.fixinsecurity.com): Security consulting, San Francisco Bay Area
-- [InfoGuard Cyber Security](https://www.infoguardsecurity.com): Audit and compliance, San Jose
-- [Netswitch](https://netswitch.net): Managed security, South San Francisco
-- [NuSpective](https://nuspective.com): Managed IT and security, Pleasanton
-- [SafeAeon](https://www.safeaeon.com): Managed security, Pleasanton
-- [Sagacent Technologies](https://sagacent.com): Managed IT and security, San Jose
-- [Sennovate](https://sennovate.com): Managed security, San Ramon
+- [BC Networks](https://bcnetworks.com): Managed IT and security, San Jose, founded by Dave Brewer
+- [Cywarden](https://www.cywarden.com): Security consulting, Dublin, founded by Ranjeet Singh Sekhon
+- [Doyensec](https://doyensec.com): Penetration testing and application security, San Francisco, founded by Luca Carettoni and John Villamil
+- [Fixin Security](https://www.fixinsecurity.com): Security consulting, San Francisco Bay Area, founded by Anshu Gupta
+- [InfoGuard Cyber Security](https://www.infoguardsecurity.com): Audit and compliance, San Jose, founded by Robert Roohparvar
+- [Netswitch](https://netswitch.net): Managed security, South San Francisco, founded by Stanley Li
+- [NuSpective](https://nuspective.com): Managed IT and security, Pleasanton, founded by David McMorrow and Bob Murtagh
+- [SafeAeon](https://www.safeaeon.com): Managed security, Pleasanton, founded by Mandeep Dhoat
+- [Sagacent Technologies](https://sagacent.com): Managed IT and security, San Jose, founded by Ed Correia
+- [Sennovate](https://sennovate.com): Managed security, San Ramon, founded by Senthil Palaniappan
 - [Sensiba](https://sensiba.com): Audit and compliance, San Jose
-- [TruAdvantage](https://www.truadvantage.com): Managed IT and security, San Jose
-- [WaveStrong](https://wavestrong.com): Security consulting, San Ramon
+- [TruAdvantage](https://www.truadvantage.com): Managed IT and security, San Jose, founded by Kayvan Yazdi and Iman Oskoorouchi
+- [WaveStrong](https://wavestrong.com): Security consulting, San Ramon, founded by Harpreet Walia
 
 ## Related
 

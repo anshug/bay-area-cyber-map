@@ -291,41 +291,41 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 
 **Audit and compliance (2)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [InfoGuard Cyber Security](https://www.infoguardsecurity.com) | [San Jose](https://www.infoguardsecurity.com/contact/) | [LinkedIn](https://www.linkedin.com/company/infoguard-cyber-security/) |
-| [Sensiba](https://sensiba.com) | [San Jose](https://sensiba.com/contact) | [LinkedIn](https://www.linkedin.com/company/sensiba/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [InfoGuard Cyber Security](https://www.infoguardsecurity.com) | [San Jose](https://www.infoguardsecurity.com/contact/) | [LinkedIn](https://www.linkedin.com/company/infoguard-cyber-security/) | [Robert Roohparvar](https://www.linkedin.com/in/roohparvar/), Founder and CISO |
+| [Sensiba](https://sensiba.com) | [San Jose](https://sensiba.com/contact) | [LinkedIn](https://www.linkedin.com/company/sensiba/) | - |
 
 **Managed IT and security (4)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [BC Networks](https://bcnetworks.com) | [San Jose](https://bcnetworks.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/bc-networks/) |
-| [NuSpective](https://nuspective.com) | [Pleasanton](https://nuspective.com/contact) | [LinkedIn](https://www.linkedin.com/company/nuspective/) |
-| [Sagacent Technologies](https://sagacent.com) | [San Jose](https://sagacent.com/contact) | [LinkedIn](https://www.linkedin.com/company/sagacent-technologies/) |
-| [TruAdvantage](https://www.truadvantage.com) | [San Jose](https://www.truadvantage.com/contact) | [LinkedIn](https://www.linkedin.com/company/truadvantage/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [BC Networks](https://bcnetworks.com) | [San Jose](https://bcnetworks.com/contact-us) | [LinkedIn](https://www.linkedin.com/company/bc-networks/) | [Dave Brewer](https://www.linkedin.com/in/itservicessanjose/), Founder, President and CEO |
+| [NuSpective](https://nuspective.com) | [Pleasanton](https://nuspective.com/contact) | [LinkedIn](https://www.linkedin.com/company/nuspective/) | [David McMorrow](https://www.linkedin.com/in/davidmcmorrow/), Principal and Co-Founder<br>[Bob Murtagh](https://www.linkedin.com/in/bob-murtagh-11965/), Principal and Co-Founder |
+| [Sagacent Technologies](https://sagacent.com) | [San Jose](https://sagacent.com/contact) | [LinkedIn](https://www.linkedin.com/company/sagacent-technologies/) | [Ed Correia](https://www.linkedin.com/in/edcorreia/), Founder and CEO |
+| [TruAdvantage](https://www.truadvantage.com) | [San Jose](https://www.truadvantage.com/contact) | [LinkedIn](https://www.linkedin.com/company/truadvantage/) | [Kayvan Yazdi](https://www.linkedin.com/in/kayvanyazdi/), Co-Founder and CEO<br>[Iman Oskoorouchi](https://www.linkedin.com/in/imanchi/), Co-Founder and President |
 
 **Managed security (3)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Netswitch](https://netswitch.net) | [South San Francisco](https://netswitch.net/contact) | [LinkedIn](https://www.linkedin.com/company/netswitch-technology-management/) |
-| [SafeAeon](https://www.safeaeon.com) | [Pleasanton](https://www.safeaeon.com/contact) | [LinkedIn](https://www.linkedin.com/company/safeaeon/) |
-| [Sennovate](https://sennovate.com) | [San Ramon](https://sennovate.com/contact) | [LinkedIn](https://www.linkedin.com/company/sennovate/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Netswitch](https://netswitch.net) | [South San Francisco](https://netswitch.net/contact) | [LinkedIn](https://www.linkedin.com/company/netswitch-inc/) | [Stanley Li](https://www.linkedin.com/in/netswitchstanleyli/), Founder and CEO |
+| [SafeAeon](https://www.safeaeon.com) | [Pleasanton](https://www.safeaeon.com/contact) | [LinkedIn](https://www.linkedin.com/company/safeaeon/) | [Mandeep Dhoat](https://www.linkedin.com/in/mandeepdhoat/), Founder and CEO |
+| [Sennovate](https://sennovate.com) | [San Ramon](https://sennovate.com/contact) | [LinkedIn](https://www.linkedin.com/company/sennovate/) | [Senthil Palaniappan](https://www.linkedin.com/in/senthil-palaniappan/), Founder and CEO |
 
 **Penetration testing and application security (1)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Doyensec](https://doyensec.com) | [San Francisco](https://doyensec.com/contact) | [LinkedIn](https://www.linkedin.com/company/doyensec/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Doyensec](https://doyensec.com) | [San Francisco](https://doyensec.com/contact) | [LinkedIn](https://www.linkedin.com/company/doyensec/) | [Luca Carettoni](https://www.linkedin.com/in/lucacarettoni/), Co-Founder<br>[John Villamil](https://www.linkedin.com/in/johnvillamil/), Co-Founder |
 
 **Security consulting (3)**
 
-| Company | City | LinkedIn |
-|---|---|---|
-| [Cywarden](https://www.cywarden.com) | [Dublin](https://www.cywarden.com/contact) | [LinkedIn](https://www.linkedin.com/company/cywarden/) |
-| [Fixin Security](https://www.fixinsecurity.com) | [San Francisco Bay Area](https://www.fixinsecurity.com) | [LinkedIn](https://www.linkedin.com/company/fixin-security/) |
-| [WaveStrong](https://wavestrong.com) | [San Ramon](https://wavestrong.com/contact) | [LinkedIn](https://www.linkedin.com/company/wavestrong/) |
+| Company | City | LinkedIn | Founders |
+|---|---|---|---|
+| [Cywarden](https://www.cywarden.com) | [Dublin](https://www.cywarden.com/contact) | [LinkedIn](https://www.linkedin.com/company/cywarden/) | [Ranjeet Singh Sekhon](https://www.linkedin.com/in/ranjeet-sekhon/), Co-Founder and COO |
+| [Fixin Security](https://www.fixinsecurity.com) | [San Francisco Bay Area](https://www.fixinsecurity.com) | [LinkedIn](https://www.linkedin.com/company/fixin-security/) | [Anshu Gupta](https://www.linkedin.com/in/fromanshu/), Founder and CISO |
+| [WaveStrong](https://wavestrong.com) | [San Ramon](https://wavestrong.com/contact) | [LinkedIn](https://www.linkedin.com/company/wavestrong/) | [Harpreet Walia](https://www.linkedin.com/in/hswalia/), Founder, President and CEO |
 
 ## Other city maps
 
@@ -337,6 +337,7 @@ Fixin Security is run by Anshu Gupta, who curates this list.
 - [officers.csv](officers.csv): one row per officer, with the page the name came from
 - [conferences.csv](conferences.csv): one row per conference
 - [companies.csv](companies.csv) and [service-providers.csv](service-providers.csv): one row per company, with the headquarters source
+- [service-provider-founders.csv](service-provider-founders.csv): one row per founder, with the page the name came from
 - [conferences-2027.ics](https://anshug.github.io/bay-area-cyber-map/conferences-2027.ics): import into Google Calendar, Outlook or Apple Calendar
 
 ## Add or correct an entry
