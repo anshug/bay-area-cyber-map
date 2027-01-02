@@ -22,7 +22,7 @@
 - [ISC2 Silicon Valley Chapter](https://www.isc2-siliconvalley-chapter.org/): status Active
 - [ISC2 San Francisco Chapter](https://www.isc2-sf-chapter.org/): status Active
 - [Cloud Security Alliance, San Francisco Chapter](https://csasfo.com/): status Active
-- [OWASP Bay Area Chapter](https://owasp.org/www-chapter-bay-area/): status Active
+- [OWASP Bay Area Chapter](https://owasp.org/chapters/bay-area): status Active
 - [ISACA Silicon Valley Chapter](https://isacasiliconvalley.org/): status Active
 - [ISACA San Francisco Chapter](https://engage.isaca.org/sanfranciscochapter/home): status Active
 - [ISSA Silicon Valley Chapter](https://sv-issa.org/): status Active
